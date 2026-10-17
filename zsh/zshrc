@@ -69,6 +69,7 @@ if [ -f "/usr/share/doc/filkoll/command-not-found.zsh" ]; then
   . "/usr/share/doc/filkoll/command-not-found.zsh"
 fi
 
-for rc in "$ZDOTDIR/rc.d/*.zsh"; do
+for rc in "$ZDOTDIR"/rc.d/*.zsh(N-.); do
   . "$rc"
 done
+unset rc
