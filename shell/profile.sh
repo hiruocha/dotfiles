@@ -106,4 +106,14 @@ if command -v ssh-tpm-agent > /dev/null 2>&1; then
   unset _ssh_tpm_sock
 fi
 
+if [ -d "$XDG_CONFIG_HOME/profile.d" ]; then
+  for _profile in "$XDG_CONFIG_HOME"/profile.d/*.sh; do
+    if [ -r "$_profile" ]; then
+      # shellcheck source=/dev/null
+      . "$_profile"
+    fi
+  done
+  unset _profile
+fi
+
 unset -f path

@@ -20,14 +20,6 @@ if [ -f "$HOME/.profile" ]; then
   # shellcheck source=/dev/null
   . "$HOME/.profile"
 fi
-if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/aliases.sh" ]; then
-  # shellcheck source=/dev/null
-  . "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/aliases.sh"
-fi
-if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/functions.sh" ]; then
-  # shellcheck source=/dev/null
-  . "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/functions.sh"
-fi
 
 NORMAL_PS='\[\e[m\]'
 YELLOW_PS='\[\e[33m\]'
