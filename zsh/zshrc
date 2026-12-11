@@ -21,11 +21,11 @@ setopt POSIX_BUILTINS
 if [ -f "$HOME/.profile" ]; then
   . "$HOME/.profile"
 fi
-if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/shell/aliases.sh" ]; then
-  . "${XDG_CONFIG_HOME:-$HOME/.config}/shell/aliases.sh"
+if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/aliases.sh" ]; then
+  . "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/aliases.sh"
 fi
-if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/shell/functions.sh" ]; then
-  . "${XDG_CONFIG_HOME:-$HOME/.config}/shell/functions.sh"
+if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/functions.sh" ]; then
+  . "${XDG_CONFIG_HOME:-$HOME/.config}/profile.d/functions.sh"
 fi
 
 setopt PROMPT_SUBST
